@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Nosotros 💖</title>
+
+<style>
+/* ===== PANTALLA DE CARGA ===== */
+#loader {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url('carga.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 25px;
+    z-index: 9999;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#contenido {
+    display: none;
+    text-align: center;
+    height: 100vh;
+    background: url('fondo.jpg') no-repeat center center/cover;
+    color: white;
+    padding: 20px;
+}
+
+/* FOTO */
+.foto {
+    width: 250px;
+    border-radius: 20px;
+    margin-top: 40px;
+}
+
+/* TEXTO */
+.mensaje {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+/* REPRODUCTOR */
+
+.audio {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- CARGA -->
+<div id="loader">
+    Cargando nuestra historia... 💕
+</div>
+
+<!-- CONTENIDO -->
+<div id="contenido">
+
+    <img src="foto.jpg" class="foto">
+
+    <div class="mensaje">
+        <p>Desde que llegaste a mi vida todo es mejor 💖</p>
+        <p>Eres mi lugar favorito, mi paz y mi todo ✨</p>
+        <p>Te amo muchísimo ❤️</p>
+    </div>
+
+</div>
+
+<!-- MUSICA -->
+<audio class="audio" controls autoplay loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// SIMULA CARGA
+setTimeout(() => {
+    document.getElementById("loader").style.display = "none";
+    document.getElementById("contenido").style.display = "block";
+}, 3000); // 3 segundos
+</script>
+
+</body>
+</html>
